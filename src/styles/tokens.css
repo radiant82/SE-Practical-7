@@ -1,0 +1,63 @@
+:root {
+  --color-background: #fdfff3;
+  --color-text: #170d09;
+  --color-surface: #8b5d4d;
+  --color-muted: #e1d9c9;
+  --color-border: #69727d;
+  --color-accent-alt: #3858e9;
+  --color-accent: #a5d02f;
+  --color-accent-text: #111111;
+
+  /* Extended measured palette tokens */
+  --color-charcoal: #2f2f2f;
+  --color-blush: #e6c9c9;
+  --color-ink-soft: #333333;
+  --color-danger: #cc3366;
+  --color-white: #ffffff;
+  --color-clay: #cab4aa;
+  --color-slate-muted: #6b6b6b;
+  --color-mist: #e0eaec;
+
+  --font-body: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, 'SFMono-Regular';
+  --font-heading: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, 'SFMono-Regular';
+
+  --text-h1: 72px;
+  --text-h2: 14px;
+  --text-h3: 18px;
+  --text-body: 12px;
+  --text-small: 11px;
+  --text-button: 16px;
+
+  --space-1: 5px;
+  --space-2: 8px;
+  --space-3: 10px;
+  --space-4: 14px;
+  --space-5: 16px;
+  --space-6: 20px;
+  --space-7: 24px;
+  --space-8: 32px;
+  --space-9: 64px;
+  --space-10: 96px;
+
+  --radius-2: 2px;
+  --radius-4: 4px;
+  --radius-5: 5px;
+  --radius-control: 6px;
+  --radius-card: 8px;
+
+  --shadow-1: rgba(255, 255, 255, 0.07) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.65) 0px 12px 32px -16px;
+  --shadow-2: rgba(0, 0, 0, 0.7) 0px 18px 36px -18px;
+  --shadow-3: rgba(0, 0, 0, 0.05) 0px 2px 4px 0px inset;
+  --shadow-4: color(srgb 0.219608 0.741176 0.972549 / 0.14) 0px 0px 0px 4px, color(srgb 0.219608 0.741176 0.972549 / 0.55) 0px 0px 14px 0px;
+
+  --container: 1382px;
+  --duration: 300ms;
+  --duration-medium: 380ms;
+  --duration-slow: 400ms;
+  --duration-reveal: 684ms;
+  --easing: ease;
+  --easing-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --easing-reveal: cubic-bezier(0.19, 0.91, 0.22, 1);
+}
+
